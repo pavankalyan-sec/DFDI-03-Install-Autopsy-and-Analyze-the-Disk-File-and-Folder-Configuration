@@ -1,5 +1,6 @@
 # Install Autopsy and Analyze the Disk File and Folder Configuration
-
+# Name: Pavan Kalyan P
+# Reg NO: 212225240104
 ## AIM
 To install **Autopsy** and use it to analyze the disk’s file and folder configuration for forensic investigation.
 
@@ -52,6 +53,10 @@ Export or recover files if required for the investigation.
 
 ## OUTPUT:
 File and Folder Configuration Analysis Results
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/63f7f8c9-10ba-4dac-b569-94fbe35ddcad" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/23efa71d-268a-4aa8-8183-b4701ceb62b2" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7fb9a3f7-9151-4959-baa8-e64795a3267f" />
+
 
 ## RESULT:
 Autopsy was installed successfully and used to analyze disk, file, and folder configuration for forensic investigation.
